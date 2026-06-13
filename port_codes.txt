@@ -1,0 +1,17 @@
+{
+  // 1 = Batha, 2 = Al Raqee, 3 = Salwa, 4 = Khafji, 5 = Rub'a Khali
+  // 6 = Halat Ammar, 7 = Dorah, 8 = Alwadeeaa, 9 = Aar'ar, 10 = Alhaditha
+  
+  // Dont cahnge these 
+
+  "1": "31",  // Batha
+  "2": "35",  // Al Raqee
+  "3": "41",  // Salwa
+  "4": "44",  // Khafji
+  "5": "48",  // Rub'a Khali
+  "6": "51",  // Halat Ammar
+  "7": "54",  // Dorah
+  "8": "66",  // Alwadeeaa
+  "9": "90",  // Aar'ar
+  "10": "95"  // Alhaditha
+}

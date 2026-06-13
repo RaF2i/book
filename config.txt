@@ -1,0 +1,33 @@
+{
+  // PORT NUMBERS:
+  // 1 = Batha, 2 = Al Raqee, 3 = Salwa, 4 = Khafji, 5 = Rub'a Khali
+  // 6 = Halat Ammar, 7 = Dorah, 8 = Alwadeeaa, 9 = Aar'ar, 10 = Alhaditha
+  //
+  // APPOINTMENT FIELDS:
+  // LABEL                  — Display name for logging
+  // ARRIVAL_PORT           — Port number from the list above
+  // DATE                   — Appointment date (YYYY-MM-DD), empty = tomorrow
+  // DECLARATION_NUMBER     — Declaration number to search
+  // APPOINTMENT_TIME       — Time for the appointment (HH:mm)
+  // PLATE_NUMBER           — Truck plate number to search
+  // VEHICLE_SEQUENCE_NUMBER — (Optional) Disambiguate trucks with same plate, empty = first match
+  // LICENSE_NUMBER         — Driver license number
+  // RESIDENT_COUNTRY       — Resident country code
+
+  "APPOINTMENTS": [
+    {
+      "LABEL": "Truck 90938 - 10am - MUHAMMAD HASHAAM",
+      "ARRIVAL_PORT": 1,
+      "DATE": "2026-06-14",
+      "DECLARATION_NUMBER": "559507",
+      "APPOINTMENT_TIME": "10:00",
+      "PLATE_NUMBER": "90938",
+      "VEHICLE_SEQUENCE_NUMBER": "90938",
+      "LICENSE_NUMBER": "909389093890938",
+      "RESIDENT_COUNTRY": "120"
+    }
+  ]
+}
+
+
+
